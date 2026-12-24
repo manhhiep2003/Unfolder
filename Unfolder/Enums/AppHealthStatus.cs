@@ -9,6 +9,7 @@ namespace Unfolder.Enums
         Healthy,
         MissingInstallLocation,
         BrokenUninstaller,
+        BrokenOrDeletedFolder,
         Unknown,
     }
 }
