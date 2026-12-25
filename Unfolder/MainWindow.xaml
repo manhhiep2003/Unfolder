@@ -5,8 +5,23 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Unfolder"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Unfolder" Height="720" Width="1180"
+        MinHeight="600" MinWidth="900">
     <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="220"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
 
+        <Border Background="#111827">
+            <StackPanel Margin="16">
+                <TextBlock Text="Unfolder" Foreground="White"
+                           FontSize="22" FontWeight="SemiBold" Margin="0,0,0,20"/>
+                <Button Content="Ứng dụng đã cài" HorizontalAlignment="Stretch"
+                        Padding="12,8" IsEnabled="False"/>
+            </StackPanel>
+        </Border>
+
+        <ContentControl Grid.Column="1" Content="{Binding CurrentViewModel}"/>
     </Grid>
 </Window>

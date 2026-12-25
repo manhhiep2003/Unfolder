@@ -2,8 +2,17 @@
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:local="clr-namespace:Unfolder"
-             StartupUri="MainWindow.xaml">
+             xmlns:conv="clr-namespace:Unfolder.Converters"
+             xmlns:vm="clr-namespace:Unfolder.ViewModels"
+             xmlns:views="clr-namespace:Unfolder.Views">
     <Application.Resources>
-         
+        <BooleanToVisibilityConverter x:Key="BoolToVisibility"/>
+        <conv:HealthStatusToTextConverter x:Key="HealthStatusToText"/>
+        <conv:HealthStatusToBrushConverter x:Key="HealthStatusToBrush"/>
+        <conv:AppSourceTypeToTextConverter x:Key="AppSourceTypeToText"/>
+
+        <DataTemplate DataType="{x:Type vm:InstalledAppsViewModel}">
+            <views:InstalledAppsView/>
+        </DataTemplate>
     </Application.Resources>
 </Application>

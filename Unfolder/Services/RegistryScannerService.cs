@@ -3,10 +3,11 @@ using System.IO;
 using System.Security;
 using Unfolder.Enums;
 using Unfolder.Models;
+using Unfolder.Services.Interfaces;
 
 namespace Unfolder.Services
 {
-    public class RegistryScannerService
+    public class RegistryScannerService : IRegistryScanner
     {
         private const string UninstallPath = @"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall";
 
